@@ -13,7 +13,7 @@
 <body>
     <header class="nav"><a class="brand" href="#home"><img src="assets\orla_logo1.png" alt=""><span></span></a><button
             class="menu" aria-label="فتح القائمة">☰</button>
-        <nav><a href="#services">الخدمات</a><a href="#repair">الصيانة</a><a href="#accounts">الحسابات</a><a
+        <nav><a href="#services">الخدمات</a><a href="#repair">الصيانة</a><a href="#digital-services">مساعدتك</a><a
                 href="#privacy">خصوصيتك</a><a href="#contact" class="pill">تواصل معنا</a></nav>
     </header>
     <main>
@@ -22,8 +22,10 @@
             <div class="hero-copy"><span class="eyebrow">ORLA • TECH & REPAIR</span>
                 <h1>حلول تقنية.<br><span>صيانة باهتمام.</span></h1>
                 <p>خدمات صيانة وتقنية للأجهزة والحسابات، بتشخيص واضح وتعامل مريح وخصوصية للسيدات.</p>
-                <div class="actions"><a class="primary" href="#services">استكشف الخدمات</a><a class="secondary"
-                        href="#contact">تواصل معنا</a></div>
+                <div class="choices">
+                    <a class="choice" href="#repair"><i>🔧</i><b>عندي جهاز خربان</b><small>هاتف، تابلت أو لابتوب</small></a>
+                    <a class="choice hot" href="#digital-services"><i>🔐</i><b>عندي مشكلة بحساب</b><small>دخول، اختراق، حظر أو خصوصية</small></a>
+                </div>
                 <div class="chips"><span>هواتف</span><span>iPad &
                         Tablet</span><span>Windows</span><span>Instagram</span></div>
             </div>
@@ -54,8 +56,8 @@
                 <article class="card">
                     <div class="icon">@</div><small>03</small>
                     <h3>استرجاع الحسابات</h3>
-                    <p>مراجعة حالات حسابات Instagram المعطّلة أو الموقوفة ومشاكل الوصول والاستئناف.</p><a
-                        href="#accounts">الحالات التي نتعامل معها ←</a>
+                    <p>مراجعة حالات الحسابات المعطّلة أو الموقوفة على منصات التواصل، ومشاكل الوصول والاستئناف.</p><a
+                        href="#digital-services">تصفّحي خدمات الحسابات ←</a>
                 </article>
                 <article class="card">
                     <div class="icon">⌘</div><small>04</small>
@@ -93,20 +95,262 @@
                 <p>نوع الصيانة يعتمد على نتيجة الفحص وحالة الجهاز.</p>
             </div>
         </section>
-        <section class="accounts" id="accounts">
-            <div class="account-card">
-                <div><span class="tag">Instagram Recovery</span>
-                    <h2>حسابك مبنّد<br>أو فقدت الوصول؟</h2>
-                    <p>بنراجع حالة الحساب أولًا ونحدد مسار الاسترداد أو الاستئناف الرسمي المناسب حسب نوع المشكلة.</p>
-                </div>
-                <div class="account-types"><span>Disabled — حساب معطّل</span><span>Suspended — حساب
-                        موقوف</span><span>Restricted — حساب مقيّد</span><span>Hacked — حساب مخترق</span><span>فقدان
-                        البريد أو الرقم</span><span>مشاكل التحقق من الهوية</span><span>مشاكل تسجيل
-                        الدخول</span><span>طلبات الاستئناف والمراجعة</span></div>
-            </div>
-            <p class="note">* إمكانية الاسترجاع تعتمد على حالة الحساب ونتيجة مراجعة Instagram/Meta، لذلك لا يتم ضمان
-                قبول أي طلب مسبقًا.</p>
-        </section>
+        <section class="digital-services" id="digital-services">
+    <div class="section-head">
+        <span>الدعم الرقمي والحسابات</span>
+        <h2>مساعدتك، خطوة بخطوة.</h2>
+        <p class="digital-intro">خدمات استعادة الحسابات، حل مشاكل الوصول، الحماية والخصوصية الرقمية.</p>
+    </div>
+    <div class="service-tools">
+        <label for="service-search">ابحثي عن الخدمة</label>
+        <input id="service-search" type="search" placeholder="مثلاً: استعادة حساب، رمز تحقق، اختراق..." autocomplete="off">
+        <span id="service-count">156 خدمة ضمن 15 قسمًا</span>
+    </div>
+    <div class="platforms" role="group" aria-label="اختاري المنصة"><button type="button" data-p="" aria-pressed="true">الكل</button><button type="button" data-p="instagram" aria-pressed="false">Instagram</button><button type="button" data-p="facebook" aria-pressed="false">Facebook</button><button type="button" data-p="tiktok" aria-pressed="false">TikTok</button><button type="button" data-p="whatsapp" aria-pressed="false">WhatsApp</button><button type="button" data-p="snapchat" aria-pressed="false">Snapchat</button></div>
+    <p class="hint" id="platform-hint" hidden>هون الخدمات اللي بتذكر المنصة بالاسم. الخدمات العامة (كلمة المرور، رمز التحقق، القيود...) موجودة تحت «الكل».</p>
+    <p class="empty" id="empty" hidden>ما لقينا خدمة بهالاسم. جربي كلمة تانية أو <a href="#contact">ابعتيلنا مشكلتك</a>.</p>
+    <div class="service-groups">
+        <details class="service-group">
+        <summary><span class="group-number">01</span><span class="group-name">مشاكل تسجيل الدخول وكلمات المرور</span><span class="group-count">12 خدمة</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>تشخيص مشكلة تسجيل الدخول</span><b>5–10$</b></div>
+            <div class="digital-service"><span>استعادة كلمة المرور المنسية</span><b>10–20$</b></div>
+            <div class="digital-service"><span>استعادة الوصول عند فقدان البريد الإلكتروني</span><b>15–35$</b></div>
+            <div class="digital-service"><span>استعادة الوصول عند فقدان رقم الهاتف</span><b>15–35$</b></div>
+            <div class="digital-service"><span>استعادة الوصول عند فقدان البريد والرقم معًا</span><b>25–60$</b></div>
+            <div class="digital-service"><span>حل مشكلة عدم وصول رمز SMS</span><b>10–20$</b></div>
+            <div class="digital-service"><span>حل مشكلة عدم وصول رمز البريد الإلكتروني</span><b>10–20$</b></div>
+            <div class="digital-service"><span>معالجة خطأ كلمة المرور رغم صحتها</span><b>10–25$</b></div>
+            <div class="digital-service"><span>حل مشكلة تسجيل الدخول من جهاز جديد</span><b>10–20$</b></div>
+            <div class="digital-service"><span>معالجة مشكلة «محاولة تسجيل دخول مشبوهة»</span><b>15–30$</b></div>
+            <div class="digital-service"><span>معالجة الحساب المقفل مؤقتًا</span><b>15–30$</b></div>
+            <div class="digital-service"><span>المساعدة في استعادة الوصول إلى حساب قديم</span><b>20–50$</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">02</span><span class="group-name">مشاكل المصادقة الثنائية (2FA)</span><span class="group-count">10 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>تشخيص مشكلة المصادقة الثنائية</span><b>10–15$</b></div>
+            <div class="digital-service"><span>استعادة الوصول بعد فقدان تطبيق المصادقة</span><b>20–40$</b></div>
+            <div class="digital-service"><span>استعادة الوصول بعد فقدان الهاتف</span><b>20–45$</b></div>
+            <div class="digital-service"><span>المساعدة عند فقدان Backup Codes</span><b>20–40$</b></div>
+            <div class="digital-service"><span>معالجة عدم وصول رمز المصادقة</span><b>10–25$</b></div>
+            <div class="digital-service"><span>معالجة رفض رمز المصادقة الصحيح</span><b>10–25$</b></div>
+            <div class="digital-service"><span>استعادة الوصول بعد تغيير الهاتف</span><b>15–35$</b></div>
+            <div class="digital-service"><span>معالجة فقدان جميع وسائل المصادقة</span><b>30–75$</b></div>
+            <div class="digital-service"><span>إعادة إعداد المصادقة بعد استعادة الحساب</span><b>10–20$</b></div>
+            <div class="digital-service"><span>إعداد وسيلة مصادقة احتياطية</span><b>5–15$</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">03</span><span class="group-name">الحسابات المخترقة والمسروقة</span><span class="group-count">12 خدمة</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>فحص حالة حساب يُشتبه باختراقه</span><b>10–20$</b></div>
+            <div class="digital-service"><span>المساعدة في استعادة حساب Facebook مخترق</span><b>35–100$</b></div>
+            <div class="digital-service"><span>المساعدة في استعادة حساب Instagram مخترق</span><b>35–100$</b></div>
+            <div class="digital-service"><span>المساعدة في استعادة حساب TikTok مخترق</span><b>35–100$</b></div>
+            <div class="digital-service"><span>المساعدة في استعادة حساب Snapchat مخترق</span><b>35–100$</b></div>
+            <div class="digital-service"><span>المساعدة في استعادة حساب Gmail مخترق</span><b>30–80$</b></div>
+            <div class="digital-service"><span>معالجة تغيير البريد الإلكتروني بواسطة المخترق</span><b>30–75$</b></div>
+            <div class="digital-service"><span>معالجة تغيير رقم الهاتف بواسطة المخترق</span><b>30–75$</b></div>
+            <div class="digital-service"><span>معالجة تغيير كلمة المرور بواسطة المخترق</span><b>25–60$</b></div>
+            <div class="digital-service"><span>تأمين الحساب بعد استعادته</span><b>20–40$</b></div>
+            <div class="digital-service"><span>مراجعة النشاط غير المصرح به</span><b>15–35$</b></div>
+            <div class="digital-service"><span>فحص الجهاز المرتبط بالاختراق</span><b>20–50$</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">04</span><span class="group-name">الحسابات المحظورة والمعطّلة</span><span class="group-count">17 خدمة</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>تشخيص سبب تعطيل الحساب</span><b>10–20$</b></div>
+            <div class="digital-service"><span>تجهيز اعتراض على تعطيل Facebook</span><b>20–50$</b></div>
+            <div class="digital-service"><span>تجهيز اعتراض على تعطيل Instagram</span><b>20–50$</b></div>
+            <div class="digital-service"><span>تجهيز اعتراض على حظر TikTok</span><b>20–50$</b></div>
+            <div class="digital-service"><span>تجهيز اعتراض على حظر Snapchat</span><b>20–50$</b></div>
+            <div class="digital-service"><span>تجهيز اعتراض على حظر WhatsApp</span><b>15–35$</b></div>
+            <div class="digital-service"><span>مراجعة مخالفات الحساب الظاهرة</span><b>10–25$</b></div>
+            <div class="digital-service"><span>تجهيز مستندات إثبات الهوية المطلوبة</span><b>15–30$</b></div>
+            <div class="digital-service"><span>متابعة حالة اعتراض سابق</span><b>10–25$</b></div>
+            <div class="digital-service"><span>استرجاع الحسابات المعطّلة أو الموقوفة (Disabled / Suspended)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة الحظر أو القفل الدائم (Permanent Ban)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة الحسابات المقيّدة (Restricted)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة الحسابات المعطّلة بعد الاختراق</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>تقييم أهلية الحساب للاستئناف</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>المساعدة في تقديم طلبات الاستئناف</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قرارات الاستئناف المرفوضة</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>إعداد تقارير فنية عن مشاكل الحسابات</span><b>بعد التقييم</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">05</span><span class="group-name">حذف الحسابات وإغلاقها</span><span class="group-count">10 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>حذف حساب Facebook يملكه العميل</span><b>10–20$</b></div>
+            <div class="digital-service"><span>حذف حساب Instagram يملكه العميل</span><b>10–20$</b></div>
+            <div class="digital-service"><span>حذف حساب TikTok يملكه العميل</span><b>10–20$</b></div>
+            <div class="digital-service"><span>حذف حساب Snapchat يملكه العميل</span><b>10–20$</b></div>
+            <div class="digital-service"><span>المساعدة في حذف حساب قديم لا يمكن الدخول إليه</span><b>20–50$</b></div>
+            <div class="digital-service"><span>تعطيل حساب مؤقتًا</span><b>5–15$</b></div>
+            <div class="digital-service"><span>تنزيل نسخة من بيانات الحساب قبل الحذف</span><b>10–25$</b></div>
+            <div class="digital-service"><span>إلغاء طلب حذف إذا كان التراجع ما زال متاحًا</span><b>10–20$</b></div>
+            <div class="digital-service"><span>المساعدة في الإبلاغ عن حساب مزيف</span><b>10–25$</b></div>
+            <div class="digital-service"><span>تقديم طلب رسمي بخصوص حساب شخص متوفى</span><b>20–50$</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">06</span><span class="group-name">تأمين الحسابات والحماية الرقمية</span><span class="group-count">13 خدمة</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>فحص أمان حساب واحد</span><b>10–20$</b></div>
+            <div class="digital-service"><span>تغيير كلمات المرور الضعيفة</span><b>5–15$</b></div>
+            <div class="digital-service"><span>إعداد مدير كلمات مرور</span><b>10–25$</b></div>
+            <div class="digital-service"><span>تفعيل المصادقة الثنائية</span><b>5–15$</b></div>
+            <div class="digital-service"><span>إعداد رموز الاسترداد الاحتياطية</span><b>5–15$</b></div>
+            <div class="digital-service"><span>مراجعة الأجهزة المسجّل دخولها</span><b>10–20$</b></div>
+            <div class="digital-service"><span>مراجعة التطبيقات المرتبطة بالحساب</span><b>10–20$</b></div>
+            <div class="digital-service"><span>مراجعة إعدادات الخصوصية</span><b>10–20$</b></div>
+            <div class="digital-service"><span>تأمين البريد الإلكتروني المرتبط بالحساب</span><b>15–30$</b></div>
+            <div class="digital-service"><span>إعداد مفاتيح المرور Passkeys عند توفرها</span><b>10–20$</b></div>
+            <div class="digital-service"><span>فحص رسائل التصيد والروابط المشبوهة</span><b>10–25$</b></div>
+            <div class="digital-service"><span>تأمين عدة حسابات لشخص واحد</span><b>30–70$</b></div>
+            <div class="digital-service"><span>تأمين حسابات مشروع صغير</span><b>50–120$</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">07</span><span class="group-name">مشاكل البريد الإلكتروني والحسابات المرتبطة</span><span class="group-count">7 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>استعادة الوصول إلى Gmail</span><b>15–40$</b></div>
+            <div class="digital-service"><span>استعادة الوصول إلى Outlook</span><b>15–40$</b></div>
+            <div class="digital-service"><span>استعادة الوصول إلى Apple Account</span><b>20–50$</b></div>
+            <div class="digital-service"><span>استعادة الوصول إلى حساب Google</span><b>15–40$</b></div>
+            <div class="digital-service"><span>مراجعة إعدادات الاسترداد للبريد</span><b>10–20$</b></div>
+            <div class="digital-service"><span>معالجة مشاكل ربط البريد بالحسابات</span><b>10–25$</b></div>
+            <div class="digital-service"><span>تأمين البريد بعد اختراق محتمل</span><b>20–50$</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">08</span><span class="group-name">مشاكل الصفحات والحسابات التجارية</span><span class="group-count">15 خدمة</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>استعادة صلاحيات إدارة صفحة Facebook</span><b>30–75$</b></div>
+            <div class="digital-service"><span>معالجة مشكلة فقدان مسؤول الصفحة</span><b>30–75$</b></div>
+            <div class="digital-service"><span>مراجعة صلاحيات Meta Business Manager</span><b>20–50$</b></div>
+            <div class="digital-service"><span>حل مشاكل ربط Facebook وInstagram</span><b>10–30$</b></div>
+            <div class="digital-service"><span>معالجة قيود حساب الإعلانات</span><b>25–60$</b></div>
+            <div class="digital-service"><span>تجهيز طلب مراجعة صفحة معطلة</span><b>25–60$</b></div>
+            <div class="digital-service"><span>معالجة مشاكل ربط WhatsApp Business</span><b>15–35$</b></div>
+            <div class="digital-service"><span>مراجعة ملكية الأصول التجارية الرقمية</span><b>30–75$</b></div>
+            <div class="digital-service"><span>استرجاع الحسابات التجارية المعطّلة</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة تعطيل Meta Business Manager</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة مخالفات سياسات الإعلانات</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة مشاكل توثيق النشاط التجاري</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قيود تحقيق الأرباح (Monetization)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة مشاكل أهلية تحقيق الأرباح</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قيود الحسابات الاحترافية والميزات التجارية</span><b>بعد التقييم</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">09</span><span class="group-name">مشاكل الخصوصية وانتحال الهوية</span><span class="group-count">8 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>تجهيز بلاغ انتحال شخصية</span><b>15–35$</b></div>
+            <div class="digital-service"><span>تجهيز بلاغ عن استخدام صور العميل دون إذنه</span><b>15–40$</b></div>
+            <div class="digital-service"><span>المساعدة في الإبلاغ عن نشر معلومات شخصية</span><b>20–50$</b></div>
+            <div class="digital-service"><span>توثيق حالة تحرش أو تهديد إلكتروني</span><b>20–50$</b></div>
+            <div class="digital-service"><span>مراجعة إعدادات خصوصية حسابات الأطفال بإشراف ولي الأمر</span><b>15–35$</b></div>
+            <div class="digital-service"><span>المساعدة في الإبلاغ عن حساب احتيالي</span><b>15–35$</b></div>
+            <div class="digital-service"><span>تجهيز بلاغ عن محتوى مخالف يخص العميل</span><b>15–40$</b></div>
+            <div class="digital-service"><span>مراجعة ظهور المعلومات الشخصية علنًا</span><b>20–50$</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">10</span><span class="group-name">مراجعة مخالفات معايير المجتمع</span><span class="group-count">13 خدمة</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>مخالفات معايير المجتمع (Community Guidelines)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مخالفات النزاهة والأصالة (Account Integrity)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مخالفات الهوية الحقيقية (Authentic Identity)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مخالفة انتحال شخصية منسوبة للحساب (Impersonation)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>الحسابات المصنّفة وهمية أو مزيفة</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>الرسائل المزعجة والنشر المتكرر (Spam)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>الأنشطة الآلية والبوتات</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>التفاعل والسلوك غير الأصيل (Fake Engagement)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>التحايل على أنظمة المنصة (Enforcement Circumvention)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>الاستخدام غير المصرح به</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>الاحتيال والخداع</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>النشاط المشبوه</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معايير السلامة والأمان</span><b>بعد التقييم</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">11</span><span class="group-name">مخالفات المحتوى وقرارات الإزالة</span><span class="group-count">11 خدمة</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>حقوق النشر (Copyright)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>العلامات التجارية والملكية الفكرية</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>المحتوى الجنسي والعري أو غير اللائق</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>خطاب الكراهية</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>التنمر والمضايقات</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>المحتوى العنيف والتهديدات والتحريض</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>المعلومات المضللة</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>المحتوى المحظور</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>السلع والخدمات المقيّدة</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مخالفات المحتوى الصحفي والإخباري</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قرارات إزالة المنشورات والفيديوهات</span><b>بعد التقييم</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">12</span><span class="group-name">العمر والتحقق من الهوية</span><span class="group-count">6 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>الحظر بسبب العمر (Underage Ban)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة أخطاء تاريخ الميلاد</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة مشاكل التحقق من العمر</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة مشاكل إثبات الهوية والتعطيل بسببها</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة رفض مستندات التحقق</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة مشاكل مطابقة الاسم والهوية</span><b>بعد التقييم</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">13</span><span class="group-name">قيود الاستخدام والميزات</span><span class="group-count">8 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>معالجة قيود النشر</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>تشخيص تقييد التعليقات أو الرسائل</span><b>10–25$</b></div>
+            <div class="digital-service"><span>معالجة قيود المتابعة والتفاعل</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>معالجة قيود البث المباشر (LIVE)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قيود الظهور والتوصيات</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>تشخيص مشكلة انخفاض وصول المحتوى (Shadowban)</span><b>15–40$</b></div>
+            <div class="digital-service"><span>معالجة قيود مشاركة الفيديوهات</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قيود المعاملات</span><b>بعد التقييم</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">14</span><span class="group-name">مشاكل WhatsApp وSnapchat</span><span class="group-count">8 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>حظر WhatsApp بسبب الرسائل الجماعية أو النشاط المشبوه</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مشاكل استخدام تطبيقات WhatsApp غير الرسمية</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قيود WhatsApp Business</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>تشخيص حظر الجهاز في Snapchat (Device Ban)</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>تشخيص خطأ Snapchat SS06</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>تشخيص خطأ Snapchat SS07</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>تشخيص خطأ Snapchat SS18</span><b>بعد التقييم</b></div>
+            <div class="digital-service"><span>مراجعة قيود ظهور محتوى Spotlight</span><b>بعد التقييم</b></div>
+        </div>
+        </details>
+        <details class="service-group">
+        <summary><span class="group-number">15</span><span class="group-name">خدمات إضافية تكمل مركز أورلا</span><span class="group-count">6 خدمات</span><span class="group-chevron">＋</span></summary>
+        <div class="digital-service-list">
+            <div class="digital-service"><span>نقل إعدادات الحساب إلى هاتف جديد</span><b>10–25$</b></div>
+            <div class="digital-service"><span>إعداد الحسابات على هاتف جديد</span><b>10–25$</b></div>
+            <div class="digital-service"><span>تنظيم وسائل الاسترداد لعدة حسابات</span><b>20–50$</b></div>
+            <div class="digital-service"><span>إعداد حساب جديد وتأمينه</span><b>10–25$</b></div>
+            <div class="digital-service"><span>فحص شامل للحسابات والأجهزة المرتبطة</span><b>30–75$</b></div>
+            <div class="digital-service"><span>استشارة شاملة لمشاكل الحسابات الرقمية</span><b>15–40$</b></div>
+        </div>
+        </details>
+    </div>
+    <div class="digital-notes">
+        <p><b>المصادقة الثنائية:</b> تعتمد هذه الخدمات على وسائل الاسترداد الرسمية وإثبات ملكية الحساب، ولا تشمل تجاوز المصادقة أو وسائل الحماية.</p>
+        <p><b>طلبات الحذف والبلاغات:</b> تخضع لقواعد المنصة وإثبات الحق في الطلب، ولا يمكن ضمان حذف أي حساب أو محتوى.</p>
+        <p><b>الاسترجاع والاعتراض:</b> تتم جميع الإجراءات عبر القنوات الرسمية المتاحة، وتخضع النتائج لسياسات وقرارات المنصات، دون ضمان استعادة الحساب. الخدمات المعلّمة «بعد التقييم» يُحدد سعرها بعد مراجعة الحالة.</p>
+        <p><b>ملاحظة الأسعار:</b> الأسعار بالدولار وهي تقديرية، وقد تختلف حسب حالة الحساب، مستوى التعقيد والوقت المطلوب. يتم تأكيد التكلفة بعد التشخيص وقبل البدء.</p>
+    </div>
+</section>
+        <section class="how" id="how"><div class="section-head"><span>ببساطة</span><h2>كيف بنشتغل؟</h2></div><ol class="steps"><li><b>1</b><h3>تواصلي معنا</h3><p>ابعتي وصف المشكلة ونوع الجهاز أو المنصة.</p></li><li><b>2</b><h3>التشخيص</h3><p>بنفحص الحالة وبنوضح الخيارات المتاحة.</p></li><li><b>3</b><h3>تأكيد السعر</h3><p>بتعرفي التكلفة قبل ما نبدأ.</p></li><li><b>4</b><h3>التنفيذ</h3><p>بنشتغل وبنطلعك على النتيجة.</p></li></ol></section>
+        <section class="faq"><div class="section-head"><span>أسئلة شائعة</span><h2>قبل ما تسألي</h2></div><details><summary>كم السعر؟</summary><p>الأسعار الظاهرة تقديرية بالدولار، والتكلفة النهائية بتتأكد بعد التشخيص وقبل البدء.</p></details><details><summary>هل استرجاع الحساب مضمون؟</summary><p>لا. النتيجة بتعتمد على حالة الحساب وقرار المنصة، وبنشتغل عبر القنوات الرسمية فقط.</p></details><details><summary>قديش بتاخد؟</summary><p>بتختلف حسب نوع المشكلة، ومراجعة المنصة إلها وقتها الخاص.</p></details><details><summary>شو أبعت بأول رسالة؟</summary><p>وصف المشكلة وصورة لرسالة الخطأ إن وجدت. لا تبعتي كلمة المرور أو رموز التحقق.</p></details></section>
         <section class="privacy" id="privacy">
             <div class="lock">♡</div>
             <div><span class="tag">راحتك مهمة</span>
@@ -127,6 +371,14 @@
         <div class="footer-brand"><img src="assets/orla_logo1.png" alt=""><b></b></div>
         <p>صيانة • خدمات تقنية • حلول رقمية</p><span>© <i id="year"></i> ORLA. All rights reserved.</span>
     </footer>
+    <a class="float" href="#contact">تواصلي معنا 💬</a>
+    <dialog id="order">
+        <h3>طلب خدمة</h3>
+        <p>انسخي الرسالة والصقيها بمحادثة إنستغرام:</p>
+        <textarea id="order-text" rows="3" readonly></textarea>
+        <a class="primary" id="order-go" target="_blank" rel="noopener" href="https://ig.me/m/o_rl.a">نسخ وفتح إنستغرام</a>
+        <form method="dialog"><button>إغلاق</button></form>
+    </dialog>
     <script src="script.js"></script>
 </body>
 
